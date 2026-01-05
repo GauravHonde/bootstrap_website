@@ -1,0 +1,103 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.main{
+    height: auto;
+    width: 100%;
+    float: left;
+
+}
+.menu_icons li{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: white;
+    color: green;
+    display: inline-block;
+    font-size: 20px;
+    text-align: center !important;
+    margin-top: 10px;
+    margin-left: 5px;
+
+}
+.menu_icons li i{
+        margin-top: 10px;
+}
+.nav-link{
+    color: green;
+    font-size: 20px;
+    font-weight: bold;
+}
+.image{
+    height: 300px;
+    width: 380px;
+}
+.imgess{
+    height: 250px;
+    width: 350px;
+}
+.about{
+    height: 400px;
+    width: 100%;
+    background-image: url('about.png');
+    background-position: 100% 100%;
+    /* float: left;  */
+}
+.about_blur{
+    height: 400px;
+    width: 100%;
+    background-color: hsla(256, 31%, 7%, 0.5);
+    /* background-size: cover; */
+}
+.position{
+    position: relative;
+    top: 100px;
+}
+.position1{
+    position: relative;
+    top: 20px;
+    left: 90px;
+    margin-bottom: 50px;
+}
+.about1{
+    height: 400px;
+    width: 100%;
+    background-image: url('about.png');
+    background-size: cover;
+}
+/* .hover-card{
+    height: 0px;
+    width: 300px;
+    background-color: rgba(36, 34, 34,0.5);
+    transition-property: height;
+    transition-duration: 5s;
+}
+.hover-card:hover{
+    height: 500px;
+    width: 100%;
+} */
+
+
+.image1{
+    height: 500px;
+    width: 100%;
+    background-image: url('background.png');
+    background-position: 100% 100%;
+
+}
+@media(max-width:576px){
+    .map{
+        width: 100%;
+        
+    }
+    .map1{
+        position: relative;
+        top: 50px;
+    }
+    .form{
+        position: relative;
+        top: 50px; 
+    }
+
+}
